@@ -1,3 +1,4 @@
+//Task manager app with CRUD and local storage
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function saveTasks() {
