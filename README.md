@@ -66,8 +66,7 @@ No backend setup or installation required.
 Through this project, the following concepts were implemented and strengthened:
 
 - DOM Manipulation  
-- Event Handling  
-- Array Operations  
+- Event Handling   
 - JSON & localStorage usage  
 - Responsive UI design  
 - Git version control with multiple commits  
